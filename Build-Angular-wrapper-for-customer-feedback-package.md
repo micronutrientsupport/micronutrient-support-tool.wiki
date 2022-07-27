@@ -66,4 +66,5 @@
 
 - `cd dist/ng-customer-feedback`
 - `npm login`
+- `npm version <major, minor, patch>`
 - `npm publish`

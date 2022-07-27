@@ -14,12 +14,12 @@
 - `npm install @stencil/angular-output-target --save-dev`
 - edit stencil.config.js
 - add
-    ```
+    ```JavaScript
     import { angularOutputTarget } from '@stencil/angular-output-target';
     ```
     to the imports
     and
-    ```
+    ```JavaScript
         angularOutputTarget({
           componentCorePackage: 'customer-feedback',
           directivesProxyFile: '../ng-customer-feedback/projects/ng-customer-feedback/src/lib/stencil-generated/components.ts',
@@ -33,11 +33,11 @@
 - `cd ../ng-customer-feedback`
 - update `projects/ng-customer-feedback/src/lib/ng-customer-feedback-module.ts`
 - add
-    ```
+    ```JavaScript
     import { DIRECTIVES } from './stencil-generated';
     ```
     to the imports and 
-    ```
+    ```JavaScript
     @NgModule({
       declarations: [...DIRECTIVES],
       exports: [...DIRECTIVES],
@@ -45,7 +45,7 @@
     ```    
 - edit `projects/ng-customer-feedback/src/public-api.ts`
 - add
-    ```
+    ```JavaScript
     export { DIRECTIVES } from './lib/stencil-generated';
     export * from './lib/stencil-generated/components';
     ```

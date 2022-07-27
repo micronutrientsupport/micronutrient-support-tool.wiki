@@ -21,7 +21,7 @@
     and
     ```JavaScript
         angularOutputTarget({
-          componentCorePackage: 'customer-feedback',
+          componentCorePackage: '@blaze/customer-feedback',
           directivesProxyFile: '../ng-customer-feedback/projects/ng-customer-feedback/src/lib/stencil-generated/components.ts',
           directivesArrayFile: '../ng-customer-feedback/projects/ng-customer-feedback/src/lib/stencil-generated/index.ts',
         }),
@@ -56,7 +56,7 @@
 - `cd ../customer-feedback`
 - `npm link`
 - `cd ../ng-customer-feedback`
-- `npm link customer-feedback`
+- `npm link @blaze/customer-feedback`
 
 ## Build angular wrapper
 
